@@ -1,0 +1,9 @@
+{
+  "name": "nan-cc-model-plugin",
+  "description": "Adds /cc-model guided command to switch local profiles/models for Claude Code",
+  "author": {
+    "name": "nan",
+    "email": "cnnmwnchennanann@gmail.com"
+  },
+  "version": "1.0.0"
+}
